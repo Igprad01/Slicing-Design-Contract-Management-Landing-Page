@@ -1,6 +1,6 @@
 <script setup>
-    import Paragrafh from '@/components/Elements/Paragraf/Paragrafh.vue';
-    import Heading from '@/components/Elements/Heading/Heading.vue';
+import Navlink from '@/components/Elements/Navlink/Navlink.vue';
+import Button from '@/components/Elements/Button/Button.vue';
 </script>
 
 <template>
@@ -10,25 +10,16 @@
         <!-- <div class="flex items-center space-x-2">
           <img src="/logo.svg" alt="Logo" class="w-7 h-7" />
           <span class="text-lg font-semibold">Clause</span>
-        </div> -->
-  
+        </div> -->  
         <!-- Navigation -->
-        <nav class="hidden md:flex items-center space-x-6">
-          <a href="#" class="text-gray-700 hover:text-black">Solutions</a>
-          <a href="#" class="text-gray-700 hover:text-black">Customers</a>
-          <a href="#" class="text-gray-700 hover:text-black">Pricing</a>
-        </nav>
-  
+         <Navlink />
         <!-- Buttons -->
         <div class="flex items-center space-x-3">
-          <button class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-100">
-            Log In
-          </button>
-          <button class="px-4 py-2 bg-green-900 text-white rounded-lg hover:bg-green-800">
-            Start Now
-          </button>
+          <Button Teks = 'Log in' styling="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-100"/>
+          <Button Teks = 'start Now' styling="px-4 py-2 bg-green-900 text-white rounded-lg outline-none hover:bg-green-800"/>
         </div>
       </div>
+      <!-- mobile -->
     </header>
   </template>
   

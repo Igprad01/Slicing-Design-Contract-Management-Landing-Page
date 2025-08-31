@@ -1,24 +1,24 @@
 <script setup>
-    
+import Span from '@/components/Elements/Span/span.vue'
+import Heading from '@/components/Elements/Heading/Heading.vue'
+import Button from '@/components/Elements/Button/Button.vue'
+import Paragraph from '@/components/Elements/Paragraf/Paragrafh.vue'
+
 </script>
 <template>
     <section class="bg-white py-20">
       <div class="max-w-6xl mx-auto px-6 text-center">
         <!-- Section Header -->
-        <span class="px-4 py-1 text-sm font-medium border rounded-full border-gray-300 bg-[#f5f7f3]">
-          FEATURES
-        </span>
+        <Span Teks ="FEATURES" styling="px-4 py-1 text-sm font-medium border rounded-full border-gray-300 bg-[#f5f7f3]" />
         <h2 class="mt-6 text-3xl md:text-4xl font-bold text-gray-900">
           Latest advanced technologies to <br /> ensure everything you needs
         </h2>
-        <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
-          Maximize your team's productivity and security with our affordable, 
-          user-friendly contract management system.
-        </p>
+        <Paragraph teks="Maximize your team's productivity and security with our affordable, 
+          user-friendly contract management system." Styling="mt-4 text-gray-600 max-w-2xl mx-auto"/>
   
         <!-- Feature Grid -->
         <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <!-- Dynamic Dashboard -->
+          <!-- Dynamic Dashboard -->  
           <div class="bg-[#f5f7f3] p-8 rounded-xl flex flex-col md:flex-row items-center md:items-start gap-6">
             <div class="flex-1 text-left">
               <h3 class="text-xl font-semibold text-gray-900">Dynamic dashboard</h3>
@@ -53,6 +53,28 @@
           </div>
   
           <!-- Task Management -->
+          <div class="bg-[#f5f7f3] p-8 rounded-xl text-left">
+            <h3 class="text-xl font-semibold text-gray-900">Task management</h3>
+            <p class="mt-2 text-gray-600">
+              Discuss contract queries, manage tasks, secure approvals, track progress in the workspace.
+            </p>
+            <div class="mt-4 bg-white p-4 rounded-lg border space-y-4">
+              <div class="flex items-start gap-3">
+                <!-- <img src="/avatar1.png" alt="User" class="w-8 h-8 rounded-full" /> -->
+                <p class="text-sm text-gray-700">
+                  <span class="font-medium">Bill Sanders</span> <br />
+                  Hello @Regip Dillar, Could you sign the contract before March 12th?
+                </p>
+              </div>
+              <div class="flex items-start gap-3">
+                <!-- <img src="/avatar2.png" alt="User" class="w-8 h-8 rounded-full" /> -->
+                <p class="text-sm text-gray-700">
+                  <span class="font-medium">Jane Cooper</span> <br />
+                  Uploaded new contract
+                </p>
+              </div>
+            </div>
+          </div>
           <div class="bg-[#f5f7f3] p-8 rounded-xl text-left">
             <h3 class="text-xl font-semibold text-gray-900">Task management</h3>
             <p class="mt-2 text-gray-600">

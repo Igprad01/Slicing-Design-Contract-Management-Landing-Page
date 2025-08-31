@@ -7,7 +7,7 @@ defineProps({
 
   text: {
     type: String,
-    default: true,
+    default: '',
   },
   Classname: {
     type: String,
@@ -22,12 +22,14 @@ defineProps({
       :is="`h${level}`"
       :class="[
         {
-          1: 'text-4xl',
-          2: 'text-3xl',
-          3: 'text-2xl',
-          4: 'text-xl',
+          1: 'text-5xl',
+          2: 'text-4xl',
+          3: 'text-3xl',
+          4: 'text-2xl',
           5: 'text-lg',
           6: 'text-base',
+          7: 'text-lg',
+          8: 'text-base',
         }[level],
         Classname,
       ]"
